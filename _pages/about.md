@@ -21,7 +21,7 @@ I am a M.Sc. student of [School of Computer Science](https://cs.nju.edu.cn/main.
 
 I have a broad interest in NLP and LLM, including LLM intervention and interpretability, diffusion language models, and efficient LLMs(MoE). In addition, I am keen on LLM post-training(SFT, RLHF, OPD) and AI Agents.
 
-Now I am working on diffusion language models, including llm safety(jailbreak) and privacy(membership inference attack).
+Now I am working on diffusion language models, including controllabe generation(steering) and llm safety(jailbreak, membership inference attack and alignment).
 
 # 📖 Educations
 - *2026.09 - Present*, M.Sc. Student, School of Computer Science, Nanjing University, Nanjing, China.
@@ -31,7 +31,7 @@ Now I am working on diffusion language models, including llm safety(jailbreak) a
 - *2026.01 - 2026.03*, [Radnova](https://www.radnova.com/)（绚星智慧科技）. AI Product Intern.
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 
+- *2026.12*: &nbsp;🎉🎉 One paper was accepted to **AAAI 2027**!
 
 # 📝 Publications 
 
